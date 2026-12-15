@@ -1,334 +1,329 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="Content-Language" content="es" />
-    <title>Mi Página Personal</title>
+    <title>Nahuel Juarez · Data Engineer</title>
+    <meta
+      name="description"
+      content="Nahuel Juarez, Ingeniero en Sistemas y Data Engineer. Pipelines ETL, APIs, aplicaciones de datos y automatización con Python e IA."
+    />
+    <meta property="og:title" content="Nahuel Juarez · Data Engineer" />
+    <meta
+      property="og:description"
+      content="Pipelines ETL, APIs, aplicaciones de datos y automatización con Python e IA."
+    />
+    <meta property="og:image" content="https://nahuelk99.github.io/Mi-pagina-personal/assets/perfil.jpg" />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='30' fill='%2338bdf8'%3ENJ%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     />
-    <link rel="stylesheet" href="App.css" />
-    <script
-      type="text/javascript"
-      src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"
-    ></script>
-    <script type="text/javascript">
-      function googleTranslateElementInit() {
-        new google.translate.TranslateElement(
-          {
-            pageLanguage: "es",
-            includedLanguages: "en,es",
-            layout: google.translate.TranslateElement.FloatPosition.TOP_RIGHT,
-            autoDisplay: false,
-          },
-          "google_translate_element"
-        );
-      }
-    </script>
-    <script>
-      window.addEventListener("load", function () {
-        // Detecta el idioma del navegador
-        const userLang = navigator.language || navigator.userLanguage;
-
-        // Si el idioma preferido es inglés, traduce automáticamente
-        if (userLang.startsWith("en")) {
-          setTimeout(() => {
-            const selectElement = document.querySelector(".goog-te-combo");
-            if (selectElement) {
-              selectElement.value = "en";
-              selectElement.dispatchEvent(new Event("change"));
-            }
-          }, 1000);
-        }
-      });
-    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="main.js" defer></script>
   </head>
   <body>
-    <header>
-      <div id="google_translate_element"></div>
-      <h1>Bienvenido a Mi Página Personal</h1>
+    <a class="skip-link" href="#inicio">
+      <span lang="es">Saltar al contenido</span><span lang="en">Skip to content</span>
+    </a>
+
+    <header class="topbar">
+      <nav class="nav container" aria-label="Principal">
+        <a href="#inicio" class="brand" aria-label="Inicio">NJ<span>.</span></a>
+        <button class="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Menú">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#sobre-mi"><span lang="es">Sobre mí</span><span lang="en">About</span></a></li>
+          <li><a href="#experiencia"><span lang="es">Experiencia</span><span lang="en">Experience</span></a></li>
+          <li><a href="#proyectos"><span lang="es">Proyectos</span><span lang="en">Projects</span></a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a></li>
+          <li>
+            <button class="lang-btn" type="button" aria-label="Cambiar idioma / Switch language">
+              <span lang="es">EN</span><span lang="en">ES</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
     </header>
-    <nav>
-      <a href="#acerca-de-mi">Acerca de mí</a>
-      <a href="#contacto">Contacto</a>
-      <a href="#formacion-academica">Formación Académica</a>
-      <a href="#conocimientos">Conocimientos</a>
-      <a href="#experiencia">Experiencia</a>
-      <a href="#aptitudes">Aptitudes</a>
-      <a href="#proyectos">Proyectos</a>
-    </nav>
-    <div class="container">
-      <div class="about-container">
-        <div class="profile-header">
+
+    <main>
+      <!-- HERO -->
+      <section class="hero container" id="inicio">
+        <div class="hero-text">
+          <p class="eyebrow">
+            <span class="dot"></span>
+            <span lang="es">Disponible para proyectos freelance</span>
+            <span lang="en">Available for freelance projects</span>
+          </p>
+          <h1>Nahuel Juarez</h1>
+          <p class="role">Data Engineer <span class="sep">|</span> <span lang="es">Automatización con Python e IA</span><span lang="en">Python &amp; AI Automation</span></p>
+          <p class="lead">
+            <span lang="es">Ingeniero en Sistemas. Construyo el camino completo de los datos: los extraigo, los transformo y los llevo a reportes, tableros y aplicaciones que la gente usa todos los días.</span>
+            <span lang="en">Systems Engineer. I build the full data path: extracting and transforming data, then delivering it to reports, dashboards and the applications people use every day.</span>
+          </p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#contacto">
+              <span lang="es">Hablemos</span><span lang="en">Let's talk</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a class="btn btn-ghost" href="#proyectos">
+              <span lang="es">Ver proyectos</span><span lang="en">See projects</span>
+            </a>
+          </div>
+          <ul class="socials">
+            <li><a href="https://www.linkedin.com/in/juarez-nahuel/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a></li>
+            <li><a href="https://github.com/Nahuelk99" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+            <li><a href="mailto:nahuelkbj@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
+          </ul>
+        </div>
+        <div class="hero-photo">
           <img
-            src="https://i.postimg.cc/rmDjT940/Perfil-Con-IA.jpg"
-            alt="Perfil CV"
+            src="assets/perfil.jpg"
+            alt="Foto de Nahuel Juarez"
+            width="480"
+            height="600"
           />
-          <h1>Nahuel A. Juarez</h1>
-          <p>Estudiante Ing. en Sistemas</p>
+          <div class="code-badge" aria-hidden="true">
+            <span class="k">extract</span>() → <span class="k">transform</span>() → <span class="k">load</span>()
+          </div>
         </div>
-        <div class="about-content">
-          <section id="acerca-de-mi">
-            <h2 class="section-title">Acerca de mí:</h2>
-            <p>
-              Estudiante avanzado de Ingeniería en Sistemas, con 25 años y el
-              cursado de la carrera ya finalizado. Soy un joven apasionado de la
-              tecnología y la programación, en búsqueda de una oportunidad de
-              trabajo que me permita demostrar mis conocimientos ya adquiridos
-              durante la carrera e ir formando mi perfil como ingeniero.
+      </section>
+
+      <!-- SOBRE MÍ -->
+      <section class="section container reveal" id="sobre-mi">
+        <h2 class="section-title"><span class="num">01</span><span lang="es">Sobre mí</span><span lang="en">About me</span></h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p lang="es">
+              Soy Ingeniero en Sistemas de Información (UTN – Facultad Regional Tucumán) y trabajo como desarrollador en <strong>Datalitica</strong>, donde me ocupo de todo el ciclo de los datos: análisis, procesos ETL, bases de datos, APIs y las aplicaciones donde finalmente se consumen.
             </p>
-          </section>
-          <section id="idiomas" class="language-section">
-            <h2 class="section-title">Idiomas:</h2>
-            <div class="language">
-              <span>ESPAÑOL</span>
-              <div class="progress-bar">
-                <div class="progress" style="width: 100%"></div>
-                <span class="progress-tooltip">100%</span>
-                <!-- Porcentaje estático -->
-              </div>
-            </div>
-            <div class="language">
-              <span>INGLÉS</span>
-              <div class="progress-bar">
-                <div class="progress" style="width: 60%"></div>
-                <span class="progress-tooltip">60%</span>
-                <!-- Porcentaje estático -->
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-      <section id="contacto">
-      <h2 class="section-title">Contacto</h2>
-      <div class="contact-info">
-        <div>
-            <i class="fas fa-envelope"></i>
-            <a href="mailto:nahuelkbj@gmail.com">nahuelkbj@gmail.com</a>
-        </div>
-        <div><i class="fas fa-phone"></i> 3865-325173</div>
-        <div>
-            <i class="fab fa-linkedin"></i>
-            <a href="https://www.linkedin.com/in/juarez-nahuel/" target="_blank">LinkedIn</a>
-        </div>
-        <div>
-            <i class="fab fa-github"></i>
-            <a href="https://github.com/Nahuelk99" target="_blank">GitHub</a>
-        </div>
-        <div>
-            <i class="fas fa-map-marker-alt"></i>
-            <a href="https://maps.app.goo.gl/A8vkKqPBPgB22wX86" target="_blank">Río Seco, Tucumán</a>
-        </div>
-      </div>
-      </section>
-
-      <section id="formacion-academica">
-        <h2 class="section-title">Formación Académica</h2>
-        <ul>
-          <li>
-            2019 - Actualmente: INGENIERIA EN SISTEMAS DE INFORMACION<br />
-            Universidad Tecnológica Nacional – Facultad Regional Tucumán
-          </li>
-          <br />
-          <li>
-            2012 – 2018: TECNICO EN ELECTRONICA<br />
-            Escuela Técnica N°1 de Río Seco
-          </li>
-        </ul>
-      </section>
-      <section id="conocimientos">
-        <h2 class="section-title">Conocimientos</h2>
-        <ul>
-          <li>
-            Office: Amplio manejo del paquete de Microsoft Office (Word,
-            PowerPoint y Excel).
-          </li>
-          <br />
-          <li>
-            Desarrollo Web: HTML, CSS y JavaScript. Experiencia con React.js
-          </li>
-          <br />
-          <li>
-            Desarrollo Multiplataforma: Aplicaciones móviles con React Native, Expo y
-            Tailwind CSS para la creación de interfaces modernas y responsivas.
-          </li>
-          <br />
-          <li>
-            Desarrollo Backend: Desarrollo de APIs REST e
-            integración de JWT/OAuth para autenticación.
-          </li>
-          <br />
-          <li>
-            Bases de Datos: Manejo de SQL Server, PostgreSQL y Firebase.
-          </li>
-          <br />
-          <li>
-            Gestión de Versiones: Manejo de Git y GitHub para control de
-            versiones en proyectos.
-          </li>
-          <br />
-          <li>
-            Diseño de Interfaces en Figma: Creación y prototipado de interfaces
-            intuitivas para aplicaciones iOS y Android.
-          </li>
-          <br />
-          <li>
-            Metodologías ágiles: Conocimiento en Scrum, uso de Trello y Slack.
-          </li>
-          <br />
-          <li>Otras tecnologías: Conocimientos en Java, C# y .NET.</li>
-        </ul>
-      </section>
-      <section id="experiencia">
-        <h2 class="section-title">Experiencia</h2>
-        <ul>
-          <li>
-            UTN – Proyecto Transformación Digital<br />
-            Mayo a Noviembre-2023: Desarrollo y documentación de automatización
-            de trámites
-          </li>
-          <br />
-          <li>
-            <a
-              href="https://drive.google.com/file/d/1He5xLm9vqhUBxYw9xunTmixVSGNw8bml/view"
-              target="_blank"
-              >No Country – Simulación Laboral</a
-            ><br />
-            Octubre 2024: Participación exitosa en un proyecto de análisis de
-            datos internacional
-          </li>
-          <br />
-          <li>Proyectos de Software particulares</li>
-        </ul>
-      </section>
-      <section id="aptitudes">
-        <h2 class="section-title">Aptitudes</h2>
-        <ul>
-          <li>Proactivo</li>
-          <br />
-          <li>Responsable</li>
-          <br />
-          <li>Manejo efectivo del tiempo</li>
-          <br />
-          <li>Adecuación al trabajo en equipo</li>
-          <br />
-          <li>Capacidad de adaptación rápida</li>
-        </ul>
-      </section>
-      <section id="proyectos">
-        <h2 class="section-title">Proyectos</h2>
-        <div class="proyectos-container">
-          <div class="categoria-proyectos">
-            <h3>Proyectos Frontend:</h3>
-            <div class="proyectos-grid">
-              <!-- Proyecto Frontend 1 -->
-              <div class="proyecto-card">
-                <h4 class="proyecto-titulo">
-                  <a
-                    href="https://github.com/Nahuelk99/Mi-pagina-personal"
-                    target="_blank"
-                    >Mi Página Personal</a
-                  >
-                </h4>
-                <div class="tecnologias">
-                  <span class="tech-tag html">HTML</span>
-                  <span class="tech-tag css">CSS</span>
-                  <span class="tech-tag javascript">JS</span>
-                </div>
-                <p class="proyecto-descripcion">
-                  Sitio web actual.
-                </p>
-              </div>
-              
-              <!-- Proyecto Frontend 2 -->
-              <div class="proyecto-card">
-                <h4 class="proyecto-titulo">
-                  <a
-                    href="https://github.com/Nahuelk99/TMDB-web-app"
-                    target="_blank"
-                    >Películas Recomendadas</a
-                  >
-                </h4>
-                <div class="tecnologias">
-                  <span class="tech-tag react">React.js</span>
-                  <span class="tech-tag nodejs">Node.js</span>
-                  <span class="tech-tag tailwind">Tailwind CSS</span>
-                </div>
-                <p class="proyecto-descripcion">
-                  Aplicación web para descubrir películas recomendadas.
-                </p>
-              </div>
-            </div>
+            <p lang="en">
+              I'm a Systems Engineer (UTN – Tucumán) working as a developer at <strong>Datalitica</strong>, where I handle the whole data lifecycle: analysis, ETL processes, databases, APIs and the applications where that data is finally used.
+            </p>
+            <p lang="es">
+              Me gusta automatizar lo repetitivo. Fuera del trabajo diario desarrollé un sistema que genera videos animados con IA de punta a punta y los entrega listos para publicar, con reportes automáticos por Telegram.
+            </p>
+            <p lang="en">
+              I enjoy automating repetitive work. Outside my day job I built a system that produces AI-animated videos end to end and delivers them ready to publish, with automatic reports via Telegram.
+            </p>
           </div>
-
-          <div class="categoria-proyectos">
-            <h3>Proyectos Backend:</h3>
-            <div class="proyectos-grid">
-              <!-- Proyecto Backend 1 -->
-              <div class="proyecto-card">
-                <h4 class="proyecto-titulo">
-                  <a
-                    href="https://github.com/Nahuelk99/TheMovieDatabase"
-                    target="_blank"
-                    >Crawler de Películas</a
-                  >
-                </h4>
-                <div class="tecnologias">
-                  <span class="tech-tag python">Python</span>
-                </div>
-                <p class="proyecto-descripcion">
-                  Herramienta para extraer datos de películas.
-                </p>
+          <ul class="facts">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <div><strong>Tucumán, Argentina</strong><span lang="es">Trabajo remoto</span><span lang="en">Remote work</span></div>
+            </li>
+            <li>
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <strong lang="es">Ingeniero en Sistemas</strong><strong lang="en">Systems Engineer</strong>
+                <span>UTN – FRT</span>
               </div>
-
-              <!-- Proyecto Backend 2 -->
-              <div class="proyecto-card">
-                <h4 class="proyecto-titulo">
-                  <a
-                    href="https://github.com/Nahuelk99/Blog-api"
-                    target="_blank"
-                    >Blog Personal</a
-                  >
-                </h4>
-                <div class="tecnologias">
-                  <span class="tech-tag nodejs">Node.js</span>
-                  <span class="tech-tag express">Express.js</span>
-                  <span class="tech-tag sqlserver">SQL Server</span>
-                  <span class="tech-tag jwt">JWT</span>
-                </div>
-                <p class="proyecto-descripcion">
-                  API para gestionar un blog personal con autenticación.
-                </p>
+            </li>
+            <li>
+              <i class="fa-solid fa-language"></i>
+              <div>
+                <strong lang="es">Español nativo</strong><strong lang="en">Spanish (native)</strong>
+                <span lang="es">Inglés intermedio (B1)</span><span lang="en">English (intermediate, B1)</span>
               </div>
+            </li>
+          </ul>
+        </div>
+      </section>
 
-              <!-- Proyecto Backend 3 -->
-              <div class="proyecto-card">
-                <h4 class="proyecto-titulo">
-                  <a
-                    href="https://github.com/Nahuelk99/Workout-Tracker"
-                    target="_blank"
-                    >Rastreador de Entrenamiento</a
-                  >
-                </h4>
-                <div class="tecnologias">
-                  <span class="tech-tag python">Python</span>
-                  <span class="tech-tag django">Django</span>
-                  <span class="tech-tag oauth">OAuth</span>
-                  <span class="tech-tag postgresql">PostgreSQL</span>
-                </div>
-                <p class="proyecto-descripcion">
-                  Aplicación para seguimiento de rutinas de entrenamiento.
-                </p>
-              </div>
+      <!-- EXPERIENCIA -->
+      <section class="section container reveal" id="experiencia">
+        <h2 class="section-title"><span class="num">02</span><span lang="es">Experiencia</span><span lang="en">Experience</span></h2>
+        <ol class="timeline">
+          <li class="job">
+            <div class="job-head">
+              <h3>Software Developer <span class="at">@ Datalitica</span></h3>
+              <span class="date"><span lang="es">Abr 2025 – actualidad</span><span lang="en">Apr 2025 – present</span></span>
             </div>
+            <ul lang="es">
+              <li>Desarrollo procesos ETL y pipelines de datos: extracción, limpieza y transformación de punta a punta.</li>
+              <li>Construyo aplicaciones completas (frontend, backend y bases de datos) donde se consumen esos datos.</li>
+              <li>Diseño APIs e integraciones entre sistemas.</li>
+              <li>Despliego y mantengo servicios en la nube (Google Cloud) y en servidores del cliente.</li>
+              <li>Trabajo directo con clientes: relevo la necesidad, propongo la solución y la llevo a producción.</li>
+            </ul>
+            <ul lang="en">
+              <li>Build ETL processes and data pipelines: extraction, cleaning and transformation end to end.</li>
+              <li>Develop full applications (frontend, backend and databases) where that data is consumed.</li>
+              <li>Design APIs and integrations between systems.</li>
+              <li>Deploy and maintain services in the cloud (Google Cloud) and on client servers.</li>
+              <li>Work directly with clients: gather requirements, propose the solution and take it to production.</li>
+            </ul>
+            <div class="tags">
+              <span>Python</span><span>SQL</span><span>Google Cloud</span><span>BigQuery</span><span>Supabase</span><span>PostgreSQL</span><span>React</span><span>Streamlit</span>
+            </div>
+          </li>
+          <li class="job">
+            <div class="job-head">
+              <h3>
+                <a href="https://drive.google.com/file/d/1He5xLm9vqhUBxYw9xunTmixVSGNw8bml/view" target="_blank" rel="noopener">No Country <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <span class="at" lang="es">· Simulación laboral</span><span class="at" lang="en">· Work simulation</span>
+              </h3>
+              <span class="date"><span lang="es">Oct 2024</span><span lang="en">Oct 2024</span></span>
+            </div>
+            <p lang="es">Proyecto internacional de análisis de datos en un equipo multidisciplinario.</p>
+            <p lang="en">International data analysis project within a cross-functional team.</p>
+          </li>
+          <li class="job">
+            <div class="job-head">
+              <h3>UTN <span class="at" lang="es">· Proyecto Transformación Digital</span><span class="at" lang="en">· Digital Transformation Project</span></h3>
+              <span class="date"><span lang="es">May – Nov 2023</span><span lang="en">May – Nov 2023</span></span>
+            </div>
+            <p lang="es">Desarrollo y documentación de la automatización de trámites.</p>
+            <p lang="en">Development and documentation of administrative process automation.</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- PROYECTOS -->
+      <section class="section container reveal" id="proyectos">
+        <h2 class="section-title"><span class="num">03</span><span lang="es">Proyectos</span><span lang="en">Projects</span></h2>
+
+        <div class="projects">
+          <article class="card featured">
+            <div class="card-top">
+              <i class="fa-solid fa-film card-icon"></i>
+              <span class="badge" lang="es">Destacado</span><span class="badge" lang="en">Featured</span>
+            </div>
+            <h3 lang="es">Generador automático de videos con IA</h3>
+            <h3 lang="en">Automated AI video generator</h3>
+            <p lang="es">Sistema en Python que produce videos cortos animados de punta a punta sin intervención manual: la IA escribe el guion, se genera la voz, se animan las escenas, se agregan subtítulos y portada, y el video se entrega listo para publicar. Corre programado todos los días.</p>
+            <p lang="en">Python system that produces short animated videos end to end with no manual work: AI writes the script, the voice is generated, scenes are animated, subtitles and a cover are added, and the video is delivered ready to publish. It runs on a daily schedule.</p>
+            <div class="tags"><span>Python</span><span>LLMs</span><span>Text-to-Speech</span><span>FFmpeg</span><span>Telegram API</span></div>
+          </article>
+
+          <article class="card">
+            <div class="card-top"><i class="fa-brands fa-telegram card-icon"></i></div>
+            <h3 lang="es">Bot de Telegram para entregas y reportes</h3>
+            <h3 lang="en">Telegram bot for deliveries &amp; reports</h3>
+            <p lang="es">Bot que envía archivos listos para publicar y reportes diarios automáticos, ejecutado con tareas programadas.</p>
+            <p lang="en">Bot that sends ready-to-publish files and automatic daily reports, driven by scheduled tasks.</p>
+            <div class="tags"><span>Python</span><span>Telegram API</span><span lang="es">Automatización</span><span lang="en">Automation</span></div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <i class="fa-solid fa-dumbbell card-icon"></i>
+              <a class="card-link" href="https://github.com/Nahuelk99/Workout-Tracker" target="_blank" rel="noopener" aria-label="Workout Tracker en GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <h3 lang="es">Rastreador de entrenamiento</h3>
+            <h3 lang="en">Workout tracker</h3>
+            <p lang="es">Aplicación para registrar y seguir rutinas de entrenamiento, con autenticación OAuth.</p>
+            <p lang="en">App to log and follow workout routines, with OAuth authentication.</p>
+            <div class="tags"><span>Python</span><span>Django</span><span>PostgreSQL</span><span>OAuth</span></div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <i class="fa-solid fa-pen-nib card-icon"></i>
+              <a class="card-link" href="https://github.com/Nahuelk99/Blog-api" target="_blank" rel="noopener" aria-label="Blog API en GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <h3>Blog API</h3>
+            <p lang="es">API REST para gestionar un blog personal, con autenticación JWT.</p>
+            <p lang="en">REST API to manage a personal blog, with JWT authentication.</p>
+            <div class="tags"><span>Node.js</span><span>Express</span><span>SQL Server</span><span>JWT</span></div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <i class="fa-solid fa-spider card-icon"></i>
+              <a class="card-link" href="https://github.com/Nahuelk99/TheMovieDatabase" target="_blank" rel="noopener" aria-label="Crawler de películas en GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <h3 lang="es">Crawler de películas</h3>
+            <h3 lang="en">Movie crawler</h3>
+            <p lang="es">Herramienta de extracción de datos de películas (scraping) para armar un dataset propio.</p>
+            <p lang="en">Data extraction tool (scraping) that builds a custom movie dataset.</p>
+            <div class="tags"><span>Python</span><span>Web scraping</span></div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <i class="fa-solid fa-clapperboard card-icon"></i>
+              <a class="card-link" href="https://github.com/Nahuelk99/TMDB-web-app" target="_blank" rel="noopener" aria-label="Películas recomendadas en GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <h3 lang="es">Películas recomendadas</h3>
+            <h3 lang="en">Movie recommendations</h3>
+            <p lang="es">Aplicación web para descubrir películas consumiendo la API de TMDB.</p>
+            <p lang="en">Web app to discover movies using the TMDB API.</p>
+            <div class="tags"><span>React</span><span>Node.js</span><span>Tailwind CSS</span></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- STACK -->
+      <section class="section container reveal" id="stack">
+        <h2 class="section-title"><span class="num">04</span>Stack</h2>
+        <div class="stack-grid">
+          <div class="stack-group">
+            <h3><i class="fa-solid fa-database"></i><span lang="es">Datos</span><span lang="en">Data</span></h3>
+            <div class="tags"><span>Python</span><span>SQL</span><span>ETL</span><span>BigQuery</span><span>PostgreSQL</span><span>SQL Server</span><span>Pandas</span></div>
+          </div>
+          <div class="stack-group">
+            <h3><i class="fa-solid fa-cloud"></i>Cloud &amp; DevOps</h3>
+            <div class="tags"><span>Google Cloud</span><span>Cloud Run</span><span>Supabase</span><span>Git / GitHub</span><span>Linux</span></div>
+          </div>
+          <div class="stack-group">
+            <h3><i class="fa-solid fa-server"></i>Backend</h3>
+            <div class="tags"><span>APIs REST</span><span>Node.js</span><span>Express</span><span>Django</span><span>JWT / OAuth</span></div>
+          </div>
+          <div class="stack-group">
+            <h3><i class="fa-solid fa-display"></i>Frontend</h3>
+            <div class="tags"><span>React</span><span>Streamlit</span><span>React Native</span><span>Tailwind CSS</span><span>Figma</span></div>
+          </div>
+          <div class="stack-group">
+            <h3><i class="fa-solid fa-robot"></i><span lang="es">IA y automatización</span><span lang="en">AI &amp; automation</span></h3>
+            <div class="tags"><span>LLMs (ChatGPT, Claude)</span><span>Text-to-Speech</span><span>Bots</span><span lang="es">Tareas programadas</span><span lang="en">Scheduled jobs</span></div>
+          </div>
+          <div class="stack-group">
+            <h3><i class="fa-solid fa-graduation-cap"></i><span lang="es">Formación</span><span lang="en">Education</span></h3>
+            <ul class="edu">
+              <li><strong lang="es">Ingeniería en Sistemas de Información</strong><strong lang="en">Information Systems Engineering</strong><span>UTN – Facultad Regional Tucumán</span></li>
+              <li><strong lang="es">Técnico en Electrónica</strong><strong lang="en">Electronics Technician</strong><span>Escuela Técnica N°1 de Río Seco · 2012 – 2018</span></li>
+            </ul>
           </div>
         </div>
       </section>
-    </div>
-    <footer>
-      &copy; 2024 Nahuel A. Juarez. Todos los derechos reservados.
+
+      <!-- CONTACTO -->
+      <section class="section container reveal" id="contacto">
+        <div class="contact-box">
+          <h2>
+            <span lang="es">¿Tenés un proceso que hacés a mano todos los días?</span>
+            <span lang="en">Do you have a process you still do by hand every day?</span>
+          </h2>
+          <p>
+            <span lang="es">Contame qué necesitás y te propongo cómo automatizarlo.</span>
+            <span lang="en">Tell me what you need and I'll propose how to automate it.</span>
+          </p>
+          <a class="btn btn-primary" href="mailto:nahuelkbj@gmail.com">
+            <i class="fa-solid fa-envelope"></i> nahuelkbj@gmail.com
+          </a>
+          <ul class="socials center">
+            <li><a href="https://www.linkedin.com/in/juarez-nahuel/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a></li>
+            <li><a href="https://github.com/Nahuelk99" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer container">
+      <p>© <span id="year">2026</span> Nahuel Juarez · Tucumán, Argentina</p>
     </footer>
   </body>
 </html>
